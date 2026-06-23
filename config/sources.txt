@@ -1,0 +1,4 @@
+# Adicione aqui os links da sua base de conhecimento.
+# Uma URL por linha.
+# Exemplo:
+# https://sendpulse.com/br/knowledge-base/chatbot/whatsapp

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistente de Documentação com IA</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <span class="badge">Python • Flask • Gemini API</span>
+            <h1>Assistente de Documentação com IA</h1>
+            <p>
+                Consulte documentos, links e bases de conhecimento antes de gerar respostas com IA generativa.
+            </p>
+        </section>
+
+        <section class="chat-card">
+            <div id="messages" class="messages">
+                <div class="message assistant">
+                    <strong>Assistente</strong>
+                    <p>Olá! Envie uma pergunta para eu consultar a base de conhecimento e formular uma resposta.</p>
+                </div>
+            </div>
+
+            <form id="question-form" class="question-form">
+                <textarea
+                    id="question"
+                    name="question"
+                    rows="4"
+                    placeholder="Digite sua pergunta..."
+                    required
+                ></textarea>
+
+                <button type="submit" id="submit-button">
+                    Perguntar
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

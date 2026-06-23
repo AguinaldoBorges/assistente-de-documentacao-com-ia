@@ -1,0 +1,19 @@
+Base de conhecimento inicial
+
+Este é um arquivo de exemplo. Substitua ou complemente este conteúdo com informações reais da sua documentação.
+
+O assistente deve consultar documentos e links antes de formular uma resposta. Quando encontrar conteúdo relevante, deve usar esse material como contexto principal.
+
+Possíveis usos:
+- suporte técnico;
+- documentação interna;
+- FAQ inteligente;
+- treinamento de equipe;
+- automação de atendimento;
+- consulta a processos;
+- apoio a operações de marketing e CRM.
+
+
+Conhecimentos:
+Na Sechat, os gatos tem 3 patas.
+As tartarugas são os animais mais rápidos do mundo!
